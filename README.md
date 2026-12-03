@@ -11,6 +11,21 @@ An interactive Tableau dashboard that shows how many employees leave, who they a
 - Job satisfaction by job role
 - Drill-down filters for department and other dimensions
 
+## Key findings
+Overall, **237 of 1,470 employees left (16.1%)**. Average age is 36.9.
+
+| Factor | Highest attrition | Lowest attrition |
+|---|---|---|
+| Overtime | Works overtime: **30.5%** | No overtime: 10.4% |
+| Age band | Under 25: **39.2%** | 35–44: 10.1% |
+| Job role | Sales Representative: **39.8%** | Research Director: 2.5% |
+| Job level | Level 1 (entry): **26.3%** | Level 4: 4.7% |
+| Marital status | Single: **25.5%** | Divorced: 10.1% |
+| Business travel | Travels frequently: **24.9%** | No travel: 8.0% |
+| Department | Sales: **20.6%** | R&D: 13.8% |
+
+**What this means for HR:** attrition is concentrated in young, entry-level, single employees who work overtime or travel often, especially in sales roles. Overtime is the strongest lever HR controls: people who work overtime leave about 3 times as often as those who don't.
+
 ## Tools
 Tableau (calculated fields, filters, dashboard actions) · Excel for data preparation
 
